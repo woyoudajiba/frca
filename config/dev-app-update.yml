@@ -1,0 +1,2 @@
+# No development update source. Packaged releases opt in at build time.
+updaterCacheDirName: orca-updater
